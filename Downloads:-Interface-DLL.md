@@ -1,1 +1,2 @@
-[Download DLL](https://updates.cldm.ml/ezcar/additional/ECMU.Interface.dll)
+[Download DLL](https://updates.cldm.ml/ezcar/downloads/additional/ECMU.Interface.dll)\
+Just add it as a reference to your project. You will also need the Starter class, you can get it by clicking [here](https://github.com/EzCarProject/ECMU/wiki/Example:-Starter-Class). If you are just a beginner, you should just download the example plugin by clicking [here](https://github.com/EzCarProject/YourName.YourPlugin).
