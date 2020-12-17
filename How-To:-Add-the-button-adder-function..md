@@ -29,4 +29,4 @@ public void button_Click(object sender, EventArgs e)
 5. Build/Compile the plugin and copy the DLL to EzCar.<br/>
 ![Compiling DLL](https://i.imgur.com/iNy821Z.png)<br/>
 6. You will know it works, if it is in under settings in plugins.<br/>
-![Button in plugin list](https://i.imgur.com/sOaZOSs.png)
+![Button in plugin list](https://i.imgur.com/X9BYg7H.png)
