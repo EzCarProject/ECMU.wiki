@@ -1,5 +1,6 @@
 Example:
-`public void MenuAdder(ToolStripMenuItem tsi)
+```cs
+public void MenuAdder(ToolStripMenuItem tsi)
 {
     ToolStripMenuItem subItem = new ToolStripMenuItem("test");
     subItem.Click += SubItem_Click;
@@ -9,4 +10,5 @@ Example:
 private void SubItem_Click(object sender, EventArgs e)
 {
     MessageBox.Show("Test");
-}`
+}
+```
